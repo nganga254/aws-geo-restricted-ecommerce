@@ -1,0 +1,32 @@
+*{box-sizing:border-box} :root{--ink:#17231e;--paper:#f5f3ed;--green:#375c4c;--orange:#d77b4a;--line:#d9d7cf}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.announcement{text-align:center;background:var(--green);color:#fff;padding:10px;font-size:12px;letter-spacing:.08em}
+.header{display:flex;align-items:center;justify-content:space-between;padding:22px 7%;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;letter-spacing:.12em;font-size:22px;color:var(--ink);text-decoration:none}.brand span,.accent{color:var(--orange)}
+nav{display:flex;gap:28px}nav a,.cart{color:var(--ink);text-decoration:none;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:460px;padding:55px 7%;gap:45px;align-items:center}
+.hero-copy h1{font-size:clamp(48px,7vw,80px);line-height:.98;letter-spacing:-.06em;margin:15px 0}
+.hero-copy>p:not(.eyebrow){max-width:380px;line-height:1.7;color:#58635d}
+.eyebrow{font-size:11px;letter-spacing:.16em;font-weight:700;color:var(--green)}
+.button{display:inline-block;margin-top:22px;padding:15px 24px;background:var(--ink);color:white;text-decoration:none;font-size:13px}
+.hero-art{height:370px;background:#d7c8b5;position:relative;overflow:hidden}
+.sun{position:absolute;width:180px;height:180px;border-radius:50%;background:#e6a16f;top:40px;right:40px}
+.shape{position:absolute}.shape1{width:210px;height:300px;background:#496b5a;border-radius:110px 110px 12px 12px;bottom:-70px;left:16%;transform:rotate(-15deg)}
+.shape2{width:120px;height:240px;background:#b6a78f;border-radius:60px 60px 8px 8px;bottom:-50px;right:18%;transform:rotate(18deg)}
+.hero-label{position:absolute;left:20px;bottom:20px;font-size:11px;letter-spacing:.12em;line-height:1.6;font-weight:bold}
+.section{padding:60px 7%}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.section-heading h2,.about h2{font-size:40px;letter-spacing:-.04em;margin:8px 0}.section-heading>p{font-size:12px;color:#66716a}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.product-art{height:260px;position:relative;display:grid;place-items:center;overflow:hidden}.product-art>span{position:absolute;top:15px;left:15px;font-size:11px}
+.art1{background:#d8d2c3}.art2{background:#d3ded6}.art3{background:#e4c7b2}.art4{background:#d6d8dd}
+.product-object{width:125px;height:160px;border-radius:20px 20px 12px 12px;background:#54705e;box-shadow:15px 15px 0 rgba(0,0,0,.06);transform:rotate(-8deg)}
+.art1 .product-object{width:145px;height:145px;border-radius:10px 10px 22px 22px;background:#465f50;position:relative}
+.art1 .product-object:before{content:"";position:absolute;border:7px solid #465f50;border-bottom:0;border-radius:50px 50px 0 0;width:60px;height:50px;top:-45px;left:35px}
+.art2 .product-object{width:75px;height:175px;border-radius:28px;background:#668c86;transform:rotate(6deg)}
+.art3 .product-object{width:145px;height:75px;border-radius:90px 90px 15px 15px;background:#bf7654;transform:rotate(-3deg)}
+.art3 .product-object:after{content:"";position:absolute;bottom:-40px;left:55px;width:35px;height:55px;background:#bf7654}
+.art4 .product-object{width:140px;height:95px;border-radius:15px;background:#7b8192;transform:rotate(8deg)}
+.product h3{font-size:15px;margin:15px 0 5px}.product p{color:#66716a;font-size:13px;margin:0 0 9px}.product strong{font-size:13px}
+.about{margin:30px 7% 70px;padding:55px;background:#e4e3d9;max-width:900px}.about h2{font-size:46px}.about>p:last-child{line-height:1.7;max-width:520px;color:#56635a}
+footer{padding:25px 7%;display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);font-size:12px;color:#66716a}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:35px}.hero-art{height:300px}.products{grid-template-columns:repeat(2,1fr)}nav{gap:12px}.header{padding:18px 5%}.section{padding:45px 5%}.about{margin:20px 5% 50px;padding:30px}footer{flex-wrap:wrap}}
+@media(max-width:480px){.header{flex-wrap:wrap;gap:12px}.brand{font-size:18px}.products{gap:12px}.product-art{height:200px}.section-heading{align-items:start;flex-direction:column}.hero-copy h1{font-size:56px}}
